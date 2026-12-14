@@ -217,16 +217,18 @@ A modern authentication interface focused on clean UI and usability.
 
 ## 🏆 GitHub Trophies
 
+<h2 align="left">🏆 GitHub Trophies</h2>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=techiebella&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies">
+  <img src="https://github-profile-trophy.vercel.app/?username=techiebella&theme=darkhub&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies" />
 </p>
 
 ---
 
 ## 📈 Contribution Activity
 
+<h2 align="left">📈 Contribution Activity</h2>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=techiebella&bg_color=0d1117&color=059669&line=d97706&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=techiebella&theme=github-compact&hide_border=true" alt="GitHub Contribution Activity" />
 </p>
 
 ---
