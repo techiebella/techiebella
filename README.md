@@ -1,167 +1,180 @@
 # 👋 Hi, I'm Eswari!
 
-\<h3 align="center">Computer Science Engineering Student | Aspiring Full Stack Developer | Django Enthusiast 🇮🇳\</h3>
+<h3 align="center">
+  Computer Science Engineering Student | Aspiring Full Stack Developer | Django Enthusiast 🇮🇳
+</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/techiebella](https://github.com/techiebella)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=techiebella&label=PROFILE+VIEWS&color=059669&style=flat-square](https://komarev.com/ghpvc/?username=techiebella\&label=PROFILE+VIEWS\&color=059669\&style=flat-square)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/github/followers/techiebella?label=Followers&style=flat-square&color=059669](https://img.shields.io/github/followers/techiebella?label=Followers\&style=flat-square\&color=059669)" />
-&#x20; \<img src="[https://img.shields.io/github/stars/techiebella?affiliations=OWNER&style=flat-square&color=d97706](https://img.shields.io/github/stars/techiebella?affiliations=OWNER\&style=flat-square\&color=d97706)" />
-\</p>
+<p align="center">
+  <a href="https://github.com/techiebella">
+    <img src="https://komarev.com/ghpvc/?username=techiebella&label=PROFILE+VIEWS&color=059669&style=flat-square" alt="Profile Views">
+  </a>
+  <img src="https://img.shields.io/github/followers/techiebella?label=Followers&style=flat-square&color=059669" alt="Followers">
+  <img src="https://img.shields.io/github/stars/techiebella?affiliations=OWNER&style=flat-square&color=d97706" alt="GitHub Stars">
+</p>
 
 ---
 
 ## 💫 About Me
 
-🎓 Computer Science Engineering Student
-
-💻 Aspiring Full Stack Developer passionate about building real-world applications.
-
-🐍 Experienced in Python and Django development.
-
-🌱 Currently exploring React.js, REST APIs and Machine Learning.
-
-🚀 Building projects that solve practical problems and improve my development skills.
-
-🤖 Interested in Artificial Intelligence, Web Development and Software Engineering.
-
-🎯 My mission is to become a skilled Software Engineer and create impactful technology.
+- 🎓 Computer Science Engineering Student
+- 💻 Aspiring Full Stack Developer passionate about building real-world applications.
+- 🐍 Experienced in Python and Django development.
+- 🌱 Currently exploring React.js, REST APIs and Machine Learning.
+- 🚀 Building projects that solve practical problems.
+- 🤖 Interested in Artificial Intelligence, Web Development and Software Engineering.
+- 🎯 Aspiring Software Engineer focused on creating impactful technology.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,c](https://skillicons.dev/icons?i=python,js,c)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,c" alt="Python, JavaScript and C">
+</p>
 
-### Frontend Development
+### 🎨 Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap](https://skillicons.dev/icons?i=html,css,bootstrap)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap" alt="HTML, CSS and Bootstrap">
+</p>
 
-### Backend Development
+### ⚙️ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=django](https://skillicons.dev/icons?i=django)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=django" alt="Django">
+</p>
 
-### Databases
+### 🗄️ Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,sqlite,postgres](https://skillicons.dev/icons?i=mysql,sqlite,postgres)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite" alt="PostgreSQL and SQLite">
+</p>
 
-### Tools & Platforms
+### 🔧 Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and VS Code">
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📚 Library Management System
+### 📚 1. Library Management System
 
-A full-stack Library Management System developed using Django.
+A full-stack Library Management System developed using Django to simplify library operations and student book management.
 
 **Key Features**
+- 🔐 Student and Admin Authentication
+- 📚 Book Management
+- 📖 Book Issue and Return
+- 💰 Fine Calculation
+- 👤 Student Profiles
+- 📊 Interactive Dashboard
+- 📱 Responsive Interface
 
-- Student and Admin Authentication
-- Book Management
-- Book Issue and Return
-- Fine Calculation
-- Student Profiles
-- Interactive Dashboard
-- Responsive Interface
+**Technologies:** Python • Django • HTML • CSS • Bootstrap • PostgreSQL
 
-**Technologies:** Python • Django • HTML • CSS • Bootstrap • SQLite
-
-🔗 [GitHub Repository](https://github.com/techiebella/library)
-🌐 [Live Application](https://library-zkg6.onrender.com/)
+<p>
+  <a href="https://github.com/techiebella/library">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+  <a href="https://library-zkg6.onrender.com/">
+    <img src="https://img.shields.io/badge/Live-Demo-059669?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  </a>
+</p>
 
 ---
 
-### 📝 Smart Notes
+### 📝 2. Smart Notes
 
-A modern note-taking application designed to organize and manage personal notes.
+A modern note-taking web application designed to organize and manage personal notes efficiently.
 
 **Key Features**
+- 🔐 User Authentication
+- ✏️ Create, Read, Update and Delete Notes
+- 📂 Categories and Organization
+- 📌 Pin and Favorite Notes
+- 🗃️ Archive and Trash
+- 📱 Responsive Interface
 
-- User Authentication
-- Create, Read, Update and Delete Notes
-- Categories and Organization
-- Responsive Interface
-- Clean User Experience
+**Technologies:** Python • Django • HTML • CSS • JavaScript • PostgreSQL
 
-**Technologies:** Python • Django • HTML • CSS • JavaScript
-
-🔗 [GitHub Repository](https://github.com/techiebella/notes)
-🌐 [Live Application](https://notes-uo7q.onrender.com/)
+<p>
+  <a href="https://github.com/techiebella/notes">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+  <a href="https://notes-uo7q.onrender.com/">
+    <img src="https://img.shields.io/badge/Live-Demo-059669?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo">
+  </a>
+</p>
 
 ---
 
-### ✅ Django To-Do List
+### ✅ 3. Django To-Do List
 
-A task management application with authentication and task organization.
+A task management web application with authentication and task organization.
 
 **Key Features**
-
-- User Login and Registration
-- Task Management
-- CRUD Operations
-- Responsive Design
+- 🔐 Login and Registration
+- ➕ Create New Tasks
+- ✏️ Update Tasks
+- 🗑️ Delete Tasks
+- 📱 Responsive Design
 
 **Technologies:** Python • Django • HTML • CSS • Bootstrap
 
-🔗 [GitHub Repository](https://github.com/techiebella/to-do-list)
+<p>
+  <a href="https://github.com/techiebella/to-do-list">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+</p>
 
 ---
 
-### 🧮 Scientific Calculator
+### 🧮 4. Scientific Calculator
 
 A responsive scientific calculator built using frontend technologies.
 
 **Key Features**
-
-- Scientific Calculations
-- Dark Mode
-- Responsive Interface
+- 🔢 Scientific Calculations
+- 🌙 Dark Mode
+- 📱 Responsive Interface
+- ⚡ Interactive Calculations
 
 **Technologies:** HTML • CSS • JavaScript
 
-🔗 [GitHub Repository](https://github.com/techiebella/calculator)
+<p>
+  <a href="https://github.com/techiebella/calculator">
+    <img src="https://img.shields.io/badge/GitHub-View_Repository-181717?style=for-the-badge&logo=github" alt="GitHub Repository">
+  </a>
+</p>
 
 ---
 
-### 🔐 Login Page UI
+### 🔐 5. Login Page UI
 
 A modern authentication interface focused on clean UI and usability.
 
 **Key Features**
-
 - Responsive Layout
 - Dark and Light Modes
-- Modern Interface
+- Modern User Interface
 
 ---
 
-### ✍️ Blog Website
+### ✍️ 6. Blog Website
 
-🚧 Currently Under Development
+🚧 **Currently Under Development**
 
 **Planned Features**
-
 - User Authentication
 - Rich Text Editor
 - Categories and Tags
 - Search Functionality
-- Comments
+- Comments System
 - Dark Mode
 
 ---
@@ -181,8 +194,8 @@ A modern authentication interface focused on clean UI and usability.
 
 - Build industry-oriented Full Stack applications.
 - Strengthen Python and Django expertise.
-- Develop modern frontend skills using React.
-- Learn API development and integration.
+- Develop modern frontend skills using React.js.
+- Learn REST API development and integration.
 - Contribute to open-source projects.
 - Participate in technical internships.
 - Improve problem-solving and interview skills.
@@ -191,30 +204,30 @@ A modern authentication interface focused on clean UI and usability.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=techiebella&show_icons=true&theme=transparent&hide_border=true&title_color=059669&icon_color=d97706&text_color=c9d1d9](https://github-readme-stats.vercel.app/api?username=techiebella\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=059669\&icon_color=d97706\&text_color=c9d1d9)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=techiebella&layout=compact&theme=transparent&hide_border=true&title_color=059669&text_color=c9d1d9](https://github-readme-stats.vercel.app/api/top-langs/?username=techiebella\&layout=compact\&theme=transparent\&hide_border=true\&title_color=059669\&text_color=c9d1d9)" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=techiebella&show_icons=true&theme=transparent&hide_border=true&title_color=059669&icon_color=d97706&text_color=c9d1d9" alt="GitHub Statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techiebella&layout=compact&theme=transparent&hide_border=true&title_color=059669&text_color=c9d1d9" alt="Most Used Languages">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=techiebella&theme=transparent&hide_border=true&ring=059669&fire=d97706&currStreakLabel=059669](https://streak-stats.demolab.com?user=techiebella\&theme=transparent\&hide_border=true\&ring=059669\&fire=d97706\&currStreakLabel=059669)" width="80%" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=techiebella&theme=transparent&hide_border=true&ring=059669&fire=d97706&currStreakLabel=059669" width="80%" alt="GitHub Contribution Streak">
+</p>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=techiebella&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=techiebella\&theme=darkhub\&no-frame=true\&no-bg=true\&row=1\&column=6)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=techiebella&theme=darkhub&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies">
+</p>
 
 ---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=techiebella&bg_color=0d1117&color=059669&line=d97706&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=techiebella\&bg_color=0d1117\&color=059669\&line=d97706\&point=ffffff\&area=true\&hide_border=true)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=techiebella&bg_color=0d1117&color=059669&line=d97706&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity">
+</p>
 
 ---
 
@@ -230,12 +243,25 @@ A modern authentication interface focused on clean UI and usability.
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="mailto\:reddieswari3\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact_Me-059669?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-059669?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/eswari-lakshmi-devi-reddi-714202416/](https://www.linkedin.com/in/eswari-lakshmi-devi-reddi-714202416/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-d97706?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-d97706?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://www.instagram.com/byteforge19](https://www.instagram.com/byteforge19)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-059669?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-059669?style=for-the-badge\&logo=instagram\&logoColor=white)" />   \</a>   \<a href="[https://github.com/techiebella](https://github.com/techiebella)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-d97706?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-d97706?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="mailto:reddieswari3@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-059669?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://www.linkedin.com/in/eswari-lakshmi-devi-reddi-714202416/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-d97706?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.instagram.com/byteforge19">
+    <img src="https://img.shields.io/badge/Instagram-Follow-059669?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://github.com/techiebella">
+    <img src="https://img.shields.io/badge/GitHub-Follow-d97706?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
 ---
 
-\<h3 align="center">⭐ Thanks for visiting my GitHub profile! ⭐\</h3>
+<h3 align="center">⭐ Thanks for visiting my GitHub profile! ⭐</h3>
 
-\<p align="center">
-&#x20; \<i>"Building today. Learning every day. Engineering tomorrow."\</i>
-\</p>
+<p align="center">
+  <i>"Building today. Learning every day. Engineering tomorrow."</i>
+</p>
